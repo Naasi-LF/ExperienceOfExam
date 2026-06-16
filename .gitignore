@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Keynote 文件（通常太大，可以只保留 PDF 版本）
+*.key
